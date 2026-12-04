@@ -1,5 +1,4 @@
-print("Ingrese el dia (1 a 7):")
-N = int(input())
+N = int(input(("Ingrese el dia (1 a 7):")
 
 # Un dia se muestra una sola vez, con tipo de actividad
 V = True
