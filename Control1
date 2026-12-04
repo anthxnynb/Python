@@ -1,4 +1,4 @@
-rint("1. Cafe ($1.50)")
+    print("1. Cafe ($1.50)")
     print("2. Jugo ($1.20)")
     print("3. Sandwich ($2.50)")
     print("4. Salir")
